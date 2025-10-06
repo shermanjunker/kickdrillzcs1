@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KickDrillz — youth sports training platform. Launching soon." />
+  <title>KickDrillz — Coming Soon</title>
+  <link rel="icon" href="/assets/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="/assets/logo.png" alt="KickDrillz logo" />
+      <div class="brand">
+        KickDrillz
+        <small>Elite Sports Training</small>
+      </div>
+    </header>
+
+    <section class="main">
+      <div class="content">
+        <h1>We’re almost game-ready.</h1>
+        <p class="lede">KickDrillz is building a next-gen youth sports training platform with drills, plans, and progress tracking across soccer, basketball, baseball, football, and more. Be first to try it.</p>
+        
+        <div class="badges">
+          <span class="badge">Mobile-first</span>
+          <span class="badge">Coach & Parent tools</span>
+          <span class="badge">Athlete progress</span>
+          <span class="badge">Beta invites soon</span>
+        </div>
+
+        <!-- Subscribe / interest Form (Netlify) -->
+        <form class="form-card" name="kickdrillz-interest" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+          <input type="hidden" name="form-name" value="kickdrillz-interest">
+          <p style="display:none;">
+            <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+          </p>
+
+          <div class="row">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@domain.com" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="role">I am a…</label>
+              <select id="role" name="role" required>
+                <option value="" disabled selected>Select one</option>
+                <option>Parent</option>
+                <option>Coach</option>
+                <option>Player</option>
+                <option>Team Director</option>
+                <option>League Admin</option>
+                <option>Investor</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="sport">Primary sport</label>
+              <select id="sport" name="sport">
+                <option value="" disabled selected>Select one</option>
+                <option>Soccer</option>
+                <option>Basketball</option>
+                <option>Baseball</option>
+                <option>Football</option>
+                <option>Tennis</option>
+                <option>Golf</option>
+                <option>Track &amp; Field</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="message">What would help you most?</label>
+          <textarea id="message" name="message" rows="3" placeholder="Tell us the one feature you want most…"></textarea>
+
+          <button class="primary" type="submit">Get early access</button>
+
+          <div class="meta">
+            <span>Questions? Email <a href="mailto:info@kickdrillz.com">info@kickdrillz.com</a></span>
+            <span>•</span>
+            <a href="#notify" onclick="document.getElementById('email').focus(); return false;">Notify me at launch</a>
+          </div>
+        </form>
+      </div>
+
+      <aside class="visual" aria-hidden="true">
+        <div class="hero-card">
+          <div class="hero-top">
+            <span>KickDrillz Beta</span>
+            <div class="pills">
+              <div class="pill">v0.1</div>
+              <div class="pill">Invite-only</div>
+            </div>
+          </div>
+          <div class="kpi">
+            <div class="card">
+              <div class="big">15+</div>
+              <div class="label">Sports</div>
+            </div>
+            <div class="card">
+              <div class="big">250+</div>
+              <div class="label">Drills</div>
+            </div>
+            <div class="card">
+              <div class="big">2025</div>
+              <div class="label">Launch</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <div>© 2025 KickDrillz. All rights reserved.</div>
+      <div class="socials">
+        <a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/favicon.png" alt="" width="16" height="16"></a>
+        <a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/favicon.png" alt="" width="16" height="16"></a>
+        <a href="https://www.youtube.com/" aria-label="YouTube"><img src="/assets/favicon.png" alt="" width="16" height="16"></a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
